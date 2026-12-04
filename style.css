@@ -209,7 +209,7 @@ p:last-child { margin-bottom: 0; }
     /* Platz für Unterlängen (g) und kursiven Überhang, sonst schneidet background-clip ab */
     padding: 0 .12em .2em 0; margin-bottom: -.2em; line-height: 1.05;
 }
-.hero-sub { font-size: clamp(1.1rem, 2.2vw, 1.45rem); max-width: 36ch; color: rgba(255, 255, 255, .88); margin-bottom: 2.2rem; min-height: 2.4em; }
+.hero-sub { font-size: clamp(1.1rem, 2.2vw, 1.45rem); line-height: 1.6; max-width: 36ch; color: rgba(255, 255, 255, .88); margin-bottom: 2.2rem; min-height: 3.2em; /* immer Platz für 2 Zeilen, damit der Schreibeffekt nichts verschiebt */ }
 .typed { color: var(--ice); font-weight: 500; border-right: 2px solid var(--sunset); padding-right: 3px; }
 .hero-cta { display: flex; flex-wrap: wrap; gap: .9rem; margin-bottom: 2.2rem; }
 .hero .btn-ghost { color: #fff; border-color: rgba(255, 255, 255, .3); background: rgba(255, 255, 255, .08); }
@@ -222,11 +222,11 @@ p:last-child { margin-bottom: 0; }
 .hero-social svg { width: 18px; height: 18px; }
 
 .hero-caption {
-    position: absolute; right: 1.5rem; bottom: 1.4rem; margin: 0;
+    position: absolute; right: 1.5rem; bottom: 5rem; margin: 0; /* über der Kennzahlen-Karte */
     font-family: var(--font-mono); font-size: .72rem; letter-spacing: .08em; color: rgba(255, 255, 255, .6);
 }
 .scroll-cue {
-    position: absolute; left: 50%; bottom: 1.6rem; transform: translateX(-50%);
+    position: absolute; left: 50%; bottom: 4.8rem; transform: translateX(-50%);
     width: 26px; height: 42px; border: 2px solid rgba(255, 255, 255, .5); border-radius: 14px;
 }
 .scroll-cue span {
