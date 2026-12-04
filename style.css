@@ -286,7 +286,8 @@ p:last-child { margin-bottom: 0; }
 /* ---------- Fotobänder ---------- */
 .photo-band { position: relative; margin: 0; height: clamp(260px, 48vw, 560px); overflow: hidden; isolation: isolate; }
 .photo-band picture, .photo-band img { position: absolute; inset: 0; width: 100%; height: 100%; }
-.photo-band img { object-fit: cover; height: 124%; top: -12%; will-change: transform; }
+.photo-band img { object-fit: cover; height: 124%; top: -12%; will-change: transform; scale: 1.12; transition: scale 8s var(--ease); }
+.photo-band.in img { scale: 1; }
 .photo-band::before {
     content: ''; position: absolute; inset: 0; z-index: 1; pointer-events: none;
     background: linear-gradient(180deg, var(--bg) 0%, transparent 22%, transparent 70%, var(--bg) 100%);
