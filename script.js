@@ -62,7 +62,7 @@
     }
 
     /* ---------- Reveal-Animationen ---------- */
-    var revealTargets = document.querySelectorAll('.reveal');
+    var revealTargets = document.querySelectorAll('.reveal, .photo-band');
     if ('IntersectionObserver' in window && !reduceMotion) {
         var obs = new IntersectionObserver(function (entries) {
             entries.forEach(function (en) {
